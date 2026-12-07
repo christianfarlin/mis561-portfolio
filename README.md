@@ -1,6 +1,22 @@
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
 
+**1. About Me. Your name, the role you’re aiming for, a two- or three-sentence bio, and links to Tableau Public
+and LinkedIn.**
+
+**2. Featured Work. Your three revised pieces, each written as a short case study (example below).**
+
+**3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.**
+
+**4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
+their folders.**
+
+**5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
+linked to your ai folder.**
+
+**6. Course Log (optional). Move your dated flex entries here, to the bottom, so the top of the page reads as a
+portfolio.**
+
 Initial E-Commerce Profitability Analysis, develop a basic profitability set of dashboards and explain your design, [a link to your published Tableau workbook](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_1_17893492268790/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), if I were doing this again, I'd further refine the dashboards by cleaning up the exploratory tooltips to remove unnecessary calculated-field information, adjusting the scatterplot axis and allowing label overlap so more subcategory labels are visible, and increasing the information panel's contrast with a darker background and white text. For the explanatory dashboard, I'd reorder the bars so the negative subcategories appear first, more prominently emphasize Tables' -8.46% profit margin in the title by highlighting the value in red, and strengthen the recommendation by highlighting that Tables has both the lowest profit margin and the lowest total profit.
 
 Account Profitability and Service Tiers, determine which FY2026 account service policy change Southwest Office Solutions should prioritize to improve account profitability, [a link to your published Tableau workbook](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17899784803710/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), if I were doing this again, I'd further refine the Account Portfolio dashboard by cleaning up the individual visuals, centering and emphasizing the chart titles, and increasing text contrast to better distinguish key information from the background. For the Inside Sales analysis, I'd divide accounts into smaller revenue bands, such as $1,000 increments, to compare Gross Profit and Cost to Serve within different portions of the tier. This would help determine whether the negative Net Contribution is consistent throughout Inside Sales or driven primarily by particular revenue ranges.
