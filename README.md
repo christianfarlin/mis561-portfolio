@@ -45,7 +45,7 @@ I am a dual master's candidate in Management Information Systems and Artificial 
 
 - **[Industry Growth Analysis | Three-Year Company Growth Rates](https://public.tableau.com/app/profile/christianjfarlin/viz/TechAccessandMotivation_17881432338940/Sheet1):** A comparative analysis of average three-year company growth rates across industries, identifying Consumer Products & Services as the leading industry at 1,331.79%.
 
-- **[Bear Down Bank | Card Growth Analysis & Wildcat Rewards Offer](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17929545140900/ExploratoryDashboard):** Interactive customer segmentation and eligibility analysis to identify the target audience for the bank's initial pre-approved rewards card pilot.
+- **[Bear Down Bank | Card Growth Analysis & Wildcat Rewards Offer](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17929545140900/ExploratoryDashboard):** Interactive customer eligibility and geographic segmentation analysis using FIXED level-of-detail calculations and an adjustable FICO score parameter, recommending Texas for the initial pre-approved rewards card pilot based on its 68 eligible customers and 42.77% eligibility rate.
 
 - **[Farlin Intelligence | Executive Data Storytelling Work Sample](adobe/farlin-data-storytelling.pdf):** An executive infographic recommending that Southwest Office Solutions prioritize Tables for pricing and discount review based on profitability and discount analysis.
 
