@@ -1,7 +1,6 @@
-# mis561-portfolio
-Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
-
 # Christian Farlin | Data Analytics & Visualization Portfolio
+
+This portfolio showcases applied analytics, business intelligence, data visualization, and consulting projects developed throughout MIS 561: Data Visualization for Business at the University of Arizona. These projects demonstrate my experience using Excel, Tableau, Microsoft Power BI, Adobe Express, and generative AI tools to address business challenges, communicate analytical findings, and develop actionable, evidence-based recommendations.
 
 ## About Me
 
@@ -84,8 +83,9 @@ I use artificial intelligence as a collaborative tool to explore analytical appr
 
 [View AI Fluency Training and Responsible AI Practices](ai)
 
-**6. Course Log (optional). Move your dated flex entries here, to the bottom, so the top of the page reads as a
-portfolio.**
+## Course Log
+
+The following entries document my original coursework, applied learning, design decisions, and reflections throughout MIS 561: Data Visualization for Business.
 
 Initial E-Commerce Profitability Analysis, develop a basic profitability set of dashboards and explain your design, [a link to your published Tableau workbook](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_1_17893492268790/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), if I were doing this again, I'd further refine the dashboards by cleaning up the exploratory tooltips to remove unnecessary calculated-field information, adjusting the scatterplot axis and allowing label overlap so more subcategory labels are visible, and increasing the information panel's contrast with a darker background and white text. For the explanatory dashboard, I'd reorder the bars so the negative subcategories appear first, more prominently emphasize Tables' -8.46% profit margin in the title by highlighting the value in red, and strengthen the recommendation by highlighting that Tables has both the lowest profit margin and the lowest total profit.
 
