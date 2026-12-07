@@ -76,7 +76,7 @@ Completed training and applied projects in executive communication, data storyte
 
 - **AI Fluency: Framework & Foundations:** Responsible human-AI collaboration through the four core competencies of delegation, description, discernment, and diligence.
 
-[View AI Fluency Certificate and Framework](ai) | [View Certificate on Tableau Public](INSERT_AI_CERTIFICATE_TABLEAU_URL)
+[View AI Fluency Certificate and Framework](ai) | [View Certificate on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/AIFluencyCertificate_17887755981430/Dashboard1)
 
 **5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
 linked to your ai folder.**
