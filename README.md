@@ -1,8 +1,13 @@
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
 
-**1. About Me. Your name, the role you’re aiming for, a two- or three-sentence bio, and links to Tableau Public
-and LinkedIn.**
+# Christian Farlin | Data Analytics & Visualization Portfolio
+
+## About Me
+
+I am a dual master's candidate in Management Information Systems and Artificial Intelligence for Business at the University of Arizona, aspiring to become an AI and Analytics Consultant. My professional interests include artificial intelligence, business intelligence, machine learning, data engineering, and data visualization. I aim to combine human expertise, emerging technologies, and analytical reasoning to transform complex data into actionable insights and practical business solutions.
+
+[Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/vizzes) | [LinkedIn](https://www.linkedin.com/in/christianjfarlin/)
 
 **2. Featured Work. Your three revised pieces, each written as a short case study (example below).**
 
