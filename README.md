@@ -51,8 +51,32 @@ I am a dual master's candidate in Management Information Systems and Artificial 
 
 - **[Farlin Intelligence | Profitability Consulting Pitch](adobe/farlin-product-pitch.pdf):** An eight-slide executive presentation proposing a phased profitability assessment, beginning with a two-week diagnostic of Tables profitability in the East region.
 
-**4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
-their folders.**
+## Training and Credentials
+
+### DataCamp | Microsoft Power BI
+
+Completed 10 hours of training in business intelligence, relational data modeling, DAX, interactive reporting, and decision-oriented data visualization.
+
+- **Introduction to Power BI:** Relational data modeling, automatic relationship detection, interactive filters, and reporting fundamentals.
+- **Introduction to DAX in Power BI:** Reusable measures, calculated columns, filter context, and business calculations.
+- **Data Visualization in Power BI:** Interactive visualizations, conditional formatting, drill-down, drill-through, and effective visual communication.
+
+[View Power BI Certificates and Applied Learning](power-bi) | [View Power BI Training Story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCertifications_17903801267200/PowerBIStory)
+
+### Adobe Education | Adobe Creative Skills
+
+Completed training and applied projects in executive communication, data storytelling, persuasive presentations, brand development, and generative AI.
+
+- **Adobe Creative Skills: Data Storytelling** — [View Digital Badge](adobe/farlin-adobe-data-storytelling-badge.png)
+- **Adobe Creative Skills: Product Pitches Using Generative AI** — [View Digital Badge](adobe/farlin-adobe-product-pitch-badge.png)
+
+[View Adobe Work Samples, Training, and Credentials](adobe)
+
+### Anthropic | AI Fluency
+
+- **AI Fluency: Framework & Foundations:** Responsible human-AI collaboration through the four core competencies of delegation, description, discernment, and diligence.
+
+[View AI Fluency Certificate and Framework](ai) | [View Certificate on Tableau Public](INSERT_AI_CERTIFICATE_TABLEAU_URL)
 
 **5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
 linked to your ai folder.**
