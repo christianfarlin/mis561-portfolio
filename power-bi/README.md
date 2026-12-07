@@ -80,5 +80,10 @@ I select analytical tools based on the business problem rather than assuming one
 My Power BI experience currently consists primarily of guided training and hands-on course exercises. My next professional development objectives include independent Power BI projects, report deployment through Power BI Service, and stakeholder usability testing.
 
 ---
+## Repository Organization
+
+This folder was originally named `Certifications` and served as a central location for course credentials. As part of the final MIS 561 portfolio refinement, Adobe and AI materials were organized into their respective folders, and the original folder was renamed `power-bi` to reflect its remaining contents.
+
+The empty `Power_BI` placeholder file was also removed. All existing Power BI certificates have been preserved.
 
 **Academic context:** The business applications described above draw on completed coursework and fictional business scenarios using provided datasets. Proposed Power BI implementations are extensions of my existing Excel and Tableau analyses.
