@@ -41,7 +41,15 @@ I am a dual master's candidate in Management Information Systems and Artificial 
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/AdvancinginExcelandTableau-Pt_2_17899784803710/AccountPortfolioDashboard)
 
-**3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.**
+## More Work
+
+- **[Industry Growth Analysis | Three-Year Company Growth Rates](https://public.tableau.com/app/profile/christianjfarlin/viz/TechAccessandMotivation_17881432338940/Sheet1):** A comparative analysis of average three-year company growth rates across industries, identifying Consumer Products & Services as the leading industry at 1,331.79%.
+
+- **[Bear Down Bank | Card Growth Analysis & Wildcat Rewards Offer](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17929545140900/ExploratoryDashboard):** Interactive customer segmentation and eligibility analysis to identify the target audience for the bank's initial pre-approved rewards card pilot.
+
+- **[Farlin Intelligence | Executive Data Storytelling Work Sample](adobe/farlin-data-storytelling.pdf):** An executive infographic recommending that Southwest Office Solutions prioritize Tables for pricing and discount review based on profitability and discount analysis.
+
+- **[Farlin Intelligence | Profitability Consulting Pitch](adobe/farlin-product-pitch.pdf):** An eight-slide executive presentation proposing a phased profitability assessment, beginning with a two-week diagnostic of Tables profitability in the East region.
 
 **4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
 their folders.**
