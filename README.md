@@ -78,8 +78,11 @@ Completed training and applied projects in executive communication, data storyte
 
 [View AI Fluency Certificate and Framework](ai) | [View Certificate on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/AIFluencyCertificate_17887755981430/Dashboard1)
 
-**5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
-linked to your ai folder.**
+## How I Use AI
+
+I use artificial intelligence as a collaborative tool to explore analytical approaches, troubleshoot technical challenges, critique visualizations, and refine business communication. Guided by the AI Fluency framework of delegation, description, discernment, and diligence, I critically evaluate AI-generated suggestions rather than accepting them without verification. I independently validate data, calculations, and analytical findings, protect confidential information, and retain responsibility for final recommendations and deliverables.
+
+[View AI Fluency Training and Responsible AI Practices](ai)
 
 **6. Course Log (optional). Move your dated flex entries here, to the bottom, so the top of the page reads as a
 portfolio.**
