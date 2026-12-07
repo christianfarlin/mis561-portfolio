@@ -9,7 +9,37 @@ I am a dual master's candidate in Management Information Systems and Artificial 
 
 [Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/vizzes) | [LinkedIn](https://www.linkedin.com/in/christianjfarlin/)
 
-**2. Featured Work. Your three revised pieces, each written as a short case study (example below).**
+## Featured Work
+
+### Prioritize 440 non-contactless cards for early replacement at an estimated cost of $3,520
+
+**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards to include in one early-replacement batch in Q4 2026.
+
+**Recommendation:** Replace 440 non-contactless cards expiring more than six months after September 30, 2026, at an estimated cost of $3,520. Allow cards nearing expiration to follow the bank's routine replacement schedule, expanding access to contactless payments while avoiding unnecessary replacement costs.
+
+**Built with:** Tableau (data relationships, calculated fields, custom table calculations, clustered bar charts, interactive geographic filtering, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/CardPortfolioReviewContactlessReadiness_17923891946810/ExploratoryDash)
+
+### Prioritize Tables for margin recovery: a -8.46% profit margin and $16,937.44 loss
+
+**Client:** Southwest Office Solutions · **For:** Anita Reyes, Vice President of Merchandising · **Decision:** Which product subcategory to prioritize for a 2027 margin-recovery plan.
+
+**Recommendation:** Prioritize Tables for margin recovery because it has both the lowest profit margin (-8.46%) and the largest dollar loss ($16,937.44) among all 17 product subcategories. Its profit margin is 5.53 percentage points below Bookcases, the next-lowest-performing subcategory.
+
+**Built with:** Tableau (calculated fields, interactive dashboards, scatterplots, conditional color encoding, custom color palettes), Excel (data preparation, record matching, validation)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/AdvancinginExcelandTableau-Pt_1_17893492268790/ExploratoryDash)
+
+### Reduce Inside Sales service costs to address a $16,822 net contribution loss
+
+**Client:** Southwest Office Solutions · **For:** Marcus Reyes, Vice President of Sales · **Decision:** Which FY2026 account service policy change to prioritize to improve account profitability.
+
+**Recommendation:** Reduce the Cost to Serve for Inside Sales accounts. The tier's 359 accounts generate $126,778.14 in gross profit against $143,600 in service costs, resulting in a negative net contribution of $16,821.86. Prioritize reviewing service costs before implementing broader changes to account tiers or discount policies.
+
+**Built with:** Tableau (calculated fields, service-tier analysis, interactive account exploration, custom color palettes, navigation dashboards), Excel (data preparation and validation)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/christianjfarlin/viz/AdvancinginExcelandTableau-Pt_2_17899784803710/AccountPortfolioDashboard)
 
 **3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.**
 
