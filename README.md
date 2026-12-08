@@ -14,7 +14,7 @@ I am a dual master's candidate in Management Information Systems and Artificial 
 
 **Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards to include in one early-replacement batch in Q4 2026.
 
-**Recommendation:** Replace 440 non-contactless cards expiring more than six months after September 30, 2026, at an estimated cost of $3,520. Allow cards nearing expiration to follow the bank's routine replacement schedule, expanding access to contactless payments while avoiding unnecessary replacement costs.
+**Recommendation:** Replace 440 non-contactless cards expiring more than six months after September 30, 2026, at an estimated cost of $3,520. Assuming contactless-enabled replacements and an unchanged portfolio size, contactless readiness would increase from 70.8% to 78.4%.
 
 **Built with:** Tableau (data relationships, calculated fields, custom table calculations, clustered bar charts, interactive geographic filtering, navigation buttons), Excel
 
