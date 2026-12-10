@@ -144,8 +144,9 @@ Brand Identity and Positioning: I created Farlin Intelligence as a fictional AI 
 
 Training completed: Oct 31, 2026
 
-OpenAI. (2026). *ChatGPT* (GPT-6) [Large Language Model].
-https://chatgpt.com/share/6ae7e408-5d4c-83e8-9466-e8e950c06b9c
+OpenAI. (2026). *ChatGPT* (GPT-6) [Large Language Model]. https://chatgpt.com/
+
+*Note: The original shared conversation hyperlink was removed on December 9, 2026, because it was no longer accessible. The original AI disclosure is preserved below.*
 
 I used ChatGPT (GPT-6) on October 31, 2026, to generate and refine several logo concepts for my fictional AI consulting firm, Farlin Intelligence. After selecting my preferred design, I used ChatGPT to create transparent-background versions of the logo for integration into my Adobe Express executive brief. On November 1, 2026, I returned to the same ChatGPT conversation to condense and refine my independently developed design justification, ensuring that it clearly explained my visualization decisions, addressed the assignment requirements, and remained within the required 2–3 sentences.
 
